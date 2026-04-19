@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "note": "Nahraj tento soubor na GitHub a uprav configUrl v RemoteConfig.kt. Aktualizuj selektory když se Instagram rozbije.",
+  "selectors": {
+    "reels": [
+      "a[href='/reels/']",
+      "a[href*='/reels/'][role='link']",
+      "[aria-label='Reels']",
+      "span[aria-label='Reels']",
+      "div[data-testid='reels-tray']",
+      "div[class*='ReelsTray']"
+    ],
+    "stories": [
+      "[data-testid='stories-tray']",
+      "[aria-label='Stories']",
+      "div[class*='StoriesTray']",
+      "ul[aria-label*='torie']"
+    ],
+    "suggested": [
+      "[data-testid='suggested-posts']",
+      "[aria-label*='Suggested for you']",
+      "article:has([data-testid='suggested-posts-follow-button'])"
+    ]
+  }
+}
